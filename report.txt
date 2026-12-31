@@ -1,0 +1,8 @@
+Students: 9
+Class average: 64.1
+Top student: Wanjiru (91.3)
+Passed: 7 ['Amina', 'Brian', 'Halima', 'Wanjiru', 'Yusuf', 'Grace', 'Zainab']
+Grades: {'A': 2, 'D': 2, 'B': 1, 'E': 2, 'C': 2}
+maths average: 64.7, english average: 62.8, science average: 65.0
+Passed maths AND english: ['Amina', 'Brian', 'Grace', 'Halima', 'Wanjiru', 'Zainab']
+Passed maths but NOT english: ['Yusuf']
